@@ -1,0 +1,1 @@
+void print_trace(char *action, char *token);
